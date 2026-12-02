@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>OKELLO GREGORY MARK | Full-Stack Developer, Nairobi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#EEF2F0;--surface:#FFFFFF;--ink:#0D1F1A;--muted:#51635C;--line:#C9D4CE;--green:#0B6B4B;--red:#C0392B;
+--head:"Bricolage Grotesque","Trebuchet MS",Arial,sans-serif;--body:"Source Sans 3","Segoe UI",Arial,sans-serif;
+color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1512;--surface:#121E1A;--ink:#E8F0EC;--muted:#9BB0A7;--line:#24352E;--green:#5FC9A0;--red:#E8776A;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1512;--surface:#121E1A;--ink:#E8F0EC;--muted:#9BB0A7;--line:#24352E;--green:#5FC9A0;--red:#E8776A;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 var(--body)}
+a{color:var(--green)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+header.top{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0;gap:1rem;flex-wrap:wrap}
+.brand{font:800 1.2rem var(--head);text-decoration:none;color:var(--ink)}
+nav a{margin-left:1.25rem;color:var(--muted);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--ink)}
+.hero{padding:4rem 0 3rem;border-bottom:1px solid var(--line)}
+.hero h1{font:800 clamp(2.6rem,8vw,5.6rem)/1 var(--head);margin:0 0 1.5rem;max-width:14ch;letter-spacing:-.02em}
+.hero h1 span{color:var(--green)}
+.hero p.lead{font-size:1.3rem;max-width:34em;color:var(--muted);margin:0 0 2rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn:hover{background:#ee4902}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid var(--ink);color:var(--ink)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.flag{display:flex;height:6px;margin-top:3rem;max-width:240px}
+.flag i{flex:1}
+.flag i:nth-child(1){background:#111}.flag i:nth-child(2){background:var(--red)}.flag i:nth-child(3){background:var(--green)}
+section{padding:3.5rem 0;border-bottom:1px solid var(--line)}
+h2{font:800 clamp(1.8rem,4vw,2.6rem)/1.1 var(--head);margin:0 0 1.75rem;letter-spacing:-.01em}
+.work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:2rem;align-items:start}
+.index{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.index button{all:unset;cursor:pointer;display:block;padding:.9rem .5rem;border-bottom:1px solid var(--line);font:800 1.35rem/1.2 var(--head);color:var(--muted);transition:color .15s,padding .15s}
+.index button small{display:block;font:600 .85rem var(--body);color:var(--muted);margin-top:.15rem}
+.index button:hover{color:var(--ink)}
+.index button[aria-selected="true"]{color:var(--ink);padding-left:1rem;box-shadow:inset 5px 0 0 var(--green)}
+.index button:focus-visible{outline:3px solid var(--red);outline-offset:-3px}
+.detail{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:1.75rem;min-height:340px}
+.detail h3{font:800 1.8rem/1.15 var(--head);margin:0 0 .35rem}
+.status{display:inline-block;font-weight:600;font-size:.9rem;color:var(--green);border:1.5px solid var(--green);border-radius:99px;padding:.1rem .7rem;margin-bottom:1rem}
+.detail p{margin:.5rem 0 1rem}
+.detail ul{padding-left:1.2rem;margin:0 0 1.25rem}
+.detail li{margin:.35rem 0}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem}
+.chips span{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:.15rem .6rem;font-size:.92rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2rem}
+.item h3{font:800 1.15rem var(--head);margin:0 0 .15rem}
+.item .when{color:var(--muted);font-size:.95rem;margin:0 0 .5rem}
+.skills dt{font:800 1rem var(--head);margin-top:1rem}
+.skills dd{margin:.15rem 0 0;color:var(--muted)}
+footer{padding:3rem 0 4rem}
+.mail{font:800 clamp(1.4rem,4vw,2.4rem) var(--head);word-break:break-word}
+@media (max-width:760px){.work{grid-template-columns:1fr}.detail{min-height:0}nav a{margin:0 1rem 0 0}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><a class="brand" href="#top">OKELLO GREGORY MARK</a>
+<nav aria-label="Main"><a href="#work">Projects</a><a href="#background">Background</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav></header>
+
+<main id="top">
+<div class="hero">
+<h1>I build the systems <span>Kenya</span> runs on.</h1>
+<p class="lead">Full-stack developer and ICT Support. Computer Science graduate at Zetech University. I take ideas like land registries, ticketing platforms and rental marketplaces from database design to a deployed, documented product.</p>
+<div class="btns"><a class="btn main" href="#work">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="flag" aria-hidden="true"><i></i><i></i><i></i></div>
+</div>
+
+<section id="work">
+<h2>Things I’ve built</h2>
+<div class="work">
+<div class="index" role="tablist" aria-label="Projects" id="idx"></div>
+<article class="detail" id="detail" role="tabpanel" aria-live="polite"></article>
+</div>
+</section>
+
+<section id="background">
+<h2>Background</h2>
+<div class="cols">
+<div class="item"><h3>Industrial attachment, KUCCPS</h3><p class="when">ICT department, Nairobi</p>
+<p>Supported day-to-day ICT operations and prototyped a career guidance tool that turns KCSE grades into cluster points and course recommendations.</p></div>
+<div class="item"><h3>Diploma in Computer Science</h3><p class="when">Zetech University</p>
+<p>Web development, networking,  information systems, systems analysis and design, database systems, cyber security, distributed system, software engineering, object-oriented programming, Programming Desktop Applications, routing and switching, structured programming, Computer Security,Network Design & Administration, Management Information System, statistics, probability, calculus, Operating systems, Discrete Mathematics & Financial Accounting. My end-year project was a full-stack land registration system with a 33-page report and a 26-slide defence.</p></div>
+<!--<div class="item"><h3>Founder, OnyxTech</h3><p class="when">Langata, Nairobi</p>
+<p>A solo-built technology company, <em>Innovation Beyond Limits</em>, planning 13 products, starting with TechDesk, a ticketing platform organisations subscribe to.</p></div>-->
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<dl class="skills">
+<dt>Frontend</dt><dd>HTML5, CSS3, JavaScript, React, Vite, progressive web apps, responsive design</dd>
+<dt>Backend</dt><dd>Node.js, Express, Python and Django, REST APIs, authentication, role-based access, audit logging</dd>
+<dt>Data and hosting</dt><dd>PostgreSQL, MongoDB, SQLite, Neon, Render, Cloudinary, Git and GitHub</dd>
+<dt>Real-time and payments</dt><dd>Socket.IO, Capacitor, M-Pesa STK push and Pesapal integration design</dd>
+<dt>Also</dt><dd>Linux, networking, systems analysis, Networking fundamentals, information systems analysis, ICT technical support, troubleshooting, technical writing and presentations</dd>
+</dl>
+</section>
+</main>
+
+<footer id="contact">
+<h2>Let’s work together</h2>
+<p>Feel free to reach out to me for opportunities, collaborations or project enquiries.</p>
+<a class="mail" href="mailto:gregorymark2005@gmail.com">gregorymark2005@gmail.com</a>
+<p>Phone +254723767191 · <a href="https://linkedin.com/in/gregorymark">LinkedIn</a> · <a href="https://github.com/gregommg">GitHub</a></p>
+</footer>
+</div>
+
+<script>
+/* ADD YOUR PROJECT LINKS HERE: put the full address between the quotes, e.g. "https://nyumbafind.onrender.com". Empty means no button is shown. */
+var LINKS={"Land Registration System":"https://land-registration-frontend.onrender.com","TechDesk":"https://techdesk-u519.onrender.com","SmartBiz":"https://smartbiz-a3y3.onrender.com","RentFlow":"https://rentflow-tngm.onrender.com","NyumbaFind":"https://www.nyumbafind.co.ke/","StyleHub":"https://stylehubdripoa.onrender.com","Tiketi.ke":"https://tiketi-8kdj.onrender.com","Track Movers":"https://mytruckmovers.onrender.com","Linked Up":"https://coil-itionlinked-up.netlify.app/","AUREX":""};
+var P=[
+{n:"Land Registration System",s:"Deployed",sub:"Diploma end-year project",d:"A full-stack platform for registering, selling and transferring land in a Kenyan context, with every step approved and recorded.",h:["Approval workflow and payment confirmation","Encrypted private messaging and audit logging","Role-based access for admin, registrar, owner, buyer and lawyer","Installable PWA with dark and light mode","33-page report and 26-slide defence"],t:["React 18","Vite","Node.js","Express","PostgreSQL","Render","Neon"]},
+{n:"TechDesk",s:"Deployed",sub:"OnyxTech product",d:"A ticketing platform that organisations subscribe to. The organisation sets up its employees with work emails, and its ICT team views and acts on the tickets they raise.",h:["Subscription plans for multiple organisations","Notifications, SLA tracking, assets and knowledge base","Mobile app and M-Pesa billing"],t:["SaaS","Node.js","M-Pesa"]},
+{n:"SmartBiz",s:"Deployed",sub:"OnyxTech product",d:"A business management product from the OnyxTech line.",h:["Built solo as part of the OnyxTech product line"],t:["OnyxTech","Full-stack"]},
+{n:"RentFlow",s:"Deployed",sub:"OnyxTech product",d:"A rental management product from the OnyxTech line.",h:["Built solo as part of the OnyxTech product line"],t:["OnyxTech","Full-stack"]},
+{n:"OnyxTech Product Line",s:"Planned",sub:"13 products, built solo",d:"The portfolio of products I’m building at OnyxTech, one complete product at a time.",h:["TechDesk, SmartBiz, EduCore, RentFlow, MediDesk","PeopleOS, FleetTrack, AUREX, SecureWatch","AgriLink, MarketHub, LandReg Kenya, ELeague"],t:["Product planning","Branding","Full-stack"]},
+{n:"NyumbaFind",s:"Deployed",sub:"Rental marketplace",d:"Landlords post houses with photos and a pinned location. Tenants filter, save favourites and get directions.",h:["Role-based login and admin-controlled homepage","Boosted listings, paid contact unlock and verified-property badge","Airbnb-style booking and sales listings","Pesapal payments design"],t:["PostgreSQL","Neon","Cloudinary","Render"]},
+{n:"StyleHub",s:"Deployed",sub:"Fashion e-commerce",d:"A clothing storefront with Nairobi delivery and an admin dashboard for managing products and orders.",h:["Customer accounts: update details, change password, delete account","Admin login straight to the dashboard","Cash on delivery now, M-Pesa STK push planned"],t:["Node.js","Express","PostgreSQL"]},
+{n:"Tiketi.ke",s:"Deployed",sub:"Stadium ticket booking",d:"An immersive way to pick seats at Kenyan football grounds, including Talanta, Kasarani, Nyayo, Kipchoge Keino and Bukhungu.",h:["3D stadium views instead of photos","M-Pesa, card and bank payment design","Security-first approach"],t:["3D web","Node.js","M-Pesa"]},
+{n:"Track Movers",s:"Deployed",sub:"On-demand truck requests",d:"Customers request a truck by size and see the price first. Nearby drivers accept and the customer follows the trip live.",h:["Driver document verification","Live map tracking and route navigation","Automatic request retry after 10 minutes"],t:["Web","Mobile","Maps"]},
+{n:"Linked Up",s:"Deployed",sub:"Cooperative multiplayer game",d:"Up to four friends each control one button of the same snake, so they win only by coordinating.",h:["Invite codes and friend requests","Online and in-game presence","Android and iOS packaging"],t:["Socket.IO","MongoDB","Capacitor"]},
+{n:"AUREX",s:"In development",sub:"Personal AI assistant",d:"A Jarvis-style assistant that listens for a wake phrase, remembers past conversations and carries out tasks.",h:["Android app with voice interaction","Long-term semantic memory","Multi-provider AI layer"],t:["Kotlin","Jetpack Compose","TypeScript","PostgreSQL"]}
+];
+var idx=document.getElementById("idx"),box=document.getElementById("detail");
+function show(i){
+ var p=P[i];
+ box.innerHTML="";
+ var x=function(tag,txt,cls){var e=document.createElement(tag);if(txt)e.textContent=txt;if(cls)e.className=cls;return e};
+ box.appendChild(x("span",p.s,"status"));
+ box.appendChild(x("h3",p.n));
+ box.appendChild(x("p",p.d));
+ var ul=x("ul");p.h.forEach(function(t){ul.appendChild(x("li",t))});box.appendChild(ul);
+ var c=x("div",null,"chips");p.t.forEach(function(t){c.appendChild(x("span",t))});box.appendChild(c);
+ if(LINKS[p.n]){var a=x("a","Open project","btn");a.href=LINKS[p.n];a.target="_blank";a.rel="noopener";a.style.marginTop="1.25rem";box.appendChild(a)}
+ Array.prototype.forEach.call(idx.children,function(b,j){b.setAttribute("aria-selected",j===i)});
+}
+P.forEach(function(p,i){
+ var b=document.createElement("button");b.setAttribute("role","tab");
+ b.appendChild(document.createTextNode(p.n));
+ var s=document.createElement("small");s.textContent=p.sub;b.appendChild(s);
+ b.addEventListener("click",function(){show(i)});
+ idx.appendChild(b);
+});
+show(0);
+</script>
+</body>
+</html>
